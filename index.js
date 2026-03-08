@@ -15,7 +15,7 @@ app.use("/api/students", posts);
 
 //environmental variables created in .env file!
 //must define this file in the package.json file for it to work!
-const port = process.env.PORT; //from the env file, create a fallback just in case the variable is not found 
+const port = 3000; //from the env file, create a fallback just in case the variable is not found 
 app.listen(port, ()=> console.log(`Express server is running on ${port}`)); //connecting to server
 
 
